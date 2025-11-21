@@ -1,0 +1,470 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #02015f;
+}
+
+.container {
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.flex {
+    display: flex;
+    gap: 50px
+}
+
+.logo {
+    font-size: 15px;
+    font-weight: bold;
+    align-items: center;
+    color: white;
+    margin-right: 1.3rem;
+    display: flex;
+    margin-left: 1rem;
+}
+
+.logo img {
+    max-width: 40px;
+    height: 50px;
+}
+
+nav {
+    padding-top: 10px;
+    padding-bottom: 1px;
+    margin-left: 45%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 30px;
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button {
+    background-color: rgb(252, 250, 250);
+    color: #030160;
+    padding: 5px 8px;
+    border-radius: 15px;
+    font-size: 15px;
+    border: none;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button:hover {
+    background-color: #e9d24e;
+    opacity: 3;
+    transition: 0.35s;
+}
+
+.header-content {
+    background-image: url(header\ 4\ bg.jpg);
+    padding: 20px 0;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    text-align: center;
+}
+
+.header-content h1 {
+    font-size: 155px;
+    text-align: center;
+    color: #ffde59;
+    margin-top: -2%;
+    position: absolute;
+    margin-left: 190px;
+}
+  
+.header-content img {
+    max-width: 480px;
+    height: 480px;
+    margin-right: 50%;
+    margin-top: 5%;
+}
+
+.header-content p {
+    margin-left: 80px;
+    color: #ffde59;
+    margin-top: -60px;
+    text-align: left;
+}
+
+.colomn {
+    background-color:#02015f;
+    color: white;
+    position: absolute;
+    padding: 50px 50px;
+    margin-left: 60%;
+    margin-top: -27%;
+}
+
+.colomn nav li {
+    list-style: none;
+}
+
+.colomn nav {
+    margin-left: 15%;
+}
+
+.colomn nav li a {
+    text-align: left;
+    margin-left: 15%;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.lingkaran {
+    background-color: #e9d24e;
+    border-radius: 50%;
+    padding: 15px;
+    max-width: 40px;
+    position: absolute;
+    margin-left: 48%;
+    margin-top: -25px;
+    z-index: 2;
+}
+
+.lingkaran span {
+    font-size: 17px;
+}
+
+.about .container {
+    background-color: white;
+    padding: 5px;
+}
+
+.about nav {
+    margin-left: 53%;
+}
+
+.about h2 {
+    color: #030160;
+}
+
+.about a {
+    color: #030160;
+}
+
+.about .btn {
+    background-color: #e9d24e;
+    color: #030160;
+    padding: 5px 8px;
+    border-radius: 15px;
+    font-size: 15px;
+    border: none;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn:hover {
+    background-color: #030160;
+    color: white;
+    opacity: 3;
+    transition: 0.35s;
+}
+
+.about h1 {
+    margin-left: 110px;
+    font-size: 80px;
+}
+
+.about p {
+    margin-left: 110px;
+}
+
+.about h4 {
+    background-color: #e9d24e;
+    border-radius: 20px;
+    color: white;
+    padding: 10px 20px;
+    margin-left: 110px;
+    max-width: 40%;
+    text-align: center;
+}
+
+.colomn2 {
+    background-color:#030363;
+    color: white;
+    position: absolute;
+    max-width: 50px;
+    width: 30px;
+    margin-left: 40%;
+    margin-top: -25%;
+}
+
+.photo {
+    background-color: #030160;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    margin-top: 150px;
+    margin-left: 25%;
+}
+
+.photo img{
+    max-width: 230px;
+    margin-top: -90px;
+    
+}
+
+.contact {
+    background-color: black;
+    color: white;
+    position: absolute;
+    width: 150px;
+    margin-left: -20px;
+    padding: 2px 60px;
+    margin-top: -2%;
+    z-index: 1;
+}
+
+.contact h3{
+    font-family: "Tagesschrift", system-ui;
+    font-size: 30px;
+}
+
+.contact h5 {
+    font-weight: normal;
+    margin-top: -25px;
+}
+
+.bio h3 {
+    background-color: #e9d24e;
+    border-radius: 20px;
+    color:black;
+    padding: 10px 35px;
+    margin-left: -5%;
+    text-align: center;
+    font-size: 15px;
+    margin-top: -13%;
+    position: absolute;
+}
+
+.bio h6 {
+    background-color: #e9d24e;
+    border-radius: 20px;
+    color:black;
+    padding: 10px 40px;
+    margin-left: 10%;
+    text-align: center;
+    font-size: 15px;
+    margin-top: -7%;
+    position: absolute;
+}
+
+.education h2 {
+    font-family: "Tagesschrift", system-ui;
+    font-size: 45px;
+    color: white;
+    margin-left: 110px;
+}
+
+.education table {
+    width: 90%;
+    margin-left: 95px;
+    color: white;
+}
+
+.education tr td {
+    padding-bottom: 30px;
+}
+
+.tahun {
+    font-family: "Tagesschrift", system-ui;
+    color: white;
+    font-size: 20px;
+}
+
+.school {
+    font-weight: normal;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.resume p {
+    font-family: "Ribeye Marrow", serif;
+    font-size: 100px;
+    color: #ffde59;
+    margin-left: 300px;
+    margin-top: -40%;
+}
+
+.technical {
+    margin-left: 40%;
+    color: white;
+}
+
+.technical h2 {
+    margin-left: -3%;
+    margin-top: -2%;
+}
+
+.technical-skills {
+    display: flex;
+    margin-top: -10%;
+}
+
+.technical h4 {
+    font-family: "Tagesschrift", system-ui;
+    font-size: 25px;
+    color: white;
+}
+
+.name span {
+    background-color: white;
+    color: #02015f;
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.coding h4 {
+    margin-left: 60px;
+}
+
+.coding h6 {
+    color: white;
+    font-size: 18px;
+    font-weight: normal;
+    margin-left: 60px;
+    margin-top: -5%;
+}
+
+.coding-list {
+    margin-left: 60px;
+    margin-top: -14%;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px;
+}
+
+.skils {
+    margin-top: 5%;
+}
+
+.skils span {
+    background-color: black;
+    color: white;
+    padding: 6px 25px;
+    border-radius: 20px;
+}
+
+.experience1 {
+    background-color: #e9d24e;
+    margin-left: 5%;
+    padding: 15px;
+    width: 35%;
+    color: black;
+    margin-top: -15%;
+    z-index: 2;
+    padding-bottom: 50px;
+}
+
+.experience1 h2 {
+    font-family: "Tagesschrift", system-ui;
+    font-size: 45px;
+    margin-left: 20px;
+    margin-top: 0px;
+}
+
+.experience1 .tahun {
+    color: black;
+}
+
+.experience1 table {
+    margin-top: -8%;
+}
+
+.experience1 table tr td {
+    padding: 5px; 
+}
+
+.tagss {
+    margin-left: 50px;
+}
+
+.tagss span {
+    background-color: black;
+    color: white;
+    padding: 6px 25px;
+    border-radius: 20px;
+}
+
+.language .container {
+    margin-top: -12%;
+    background-color: white;
+    padding: 15px;
+}
+ 
+.language h2 {
+    margin-left: 85%;
+    font-family: "Tagesschrift", system-ui;
+    font-size: 45px;
+}
+
+.bahasa-list {
+    display: flex;
+    gap: 60px;
+    margin-left: 85%;
+}
+
+.language span {
+    font-family: "Tagesschrift", system-ui;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.language h3 {
+    margin-left: 0%;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 2%;
+}
+
+.activities {
+    margin-top: -55%;
+}
+
+.activities h2 {
+    margin-left: 105px;
+}
+
+.activities .tahun {
+    color: black;
+}
+
+.activities table {
+    margin-left: 60px;
+    margin-top: -8%;
+}
+
+.activities table tr td {
+    padding: 9px;
+}
+
+.hobbies span {
+    font-size: 45px;  
+    margin-left: 85%;
+}
+
+.hobbies p {
+    text-align: center;
+}
+
+.hobbies .bahasa-list {
+    text-align: center;
+}
